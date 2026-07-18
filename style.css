@@ -61,6 +61,18 @@ body {
   color: var(--accent);
 }
 
+.topnav .links a.lang-switch {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.topnav .links a.lang-switch:hover {
+  border-color: var(--accent);
+}
+
 main {
   max-width: 760px;
   margin: 0 auto;
