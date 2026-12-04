@@ -18,7 +18,7 @@
 </nav>
 <main>
 <h1>NutrAI Privacy Policy</h1>
-<p><strong>Effective date:</strong> July 18, 2026</p>
+<p><strong>Effective date:</strong> December 5, 2026</p>
 <p>NutrAI ("<strong>we</strong>," "<strong>us</strong>," or "<strong>our</strong>") is a mobile nutrition-tracking application (the "<strong>App</strong>") independently developed and operated by an individual developer, with no separate registered company. This Privacy Policy explains what information we collect, how we use it, who we share it with, and the choices you have.</p>
 <p>By creating an account or using the App, you agree to the collection and use of information as described in this Policy.</p>
 <hr>
@@ -41,26 +41,39 @@
 <li><strong>Photos of meals</strong> you capture with your camera or select from your photo library</li>
 <li>AI-generated food identification results: food names, portion size (grams), and estimated calories, protein, carbs, fat, and fiber</li>
 <li>The date, time, and meal slot (breakfast/lunch/dinner/snack) you log</li>
+<li>Meals you describe in words with Quick Log</li>
 <li>Diet plans you select or create, and your daily progress against them</li>
+<li>Water intake, body weight, and logging streaks you record in the App</li>
+<li>Rewards you claim (daily check-ins, weekly chests, achievements)</li>
 </ul>
 <h3>1.4 Conversations</h3>
 <ul>
 <li>Messages you send to the in-app AI nutrition assistant, and the assistant's replies</li>
 </ul>
-<h3>1.5 Subscription & Purchase Information</h3>
+<h3>1.5 Apple Health & Health Connect (optional)</h3>
+<p>If you turn on health sync, and only for the data types you allow in the system permission screen, the App:</p>
 <ul>
-<li>Your subscription tier (Explorer, Member, Pro) and credit balance</li>
+<li><strong>Reads</strong> steps, active calories burned, body weight, and water intake from Apple Health (iOS) or Health Connect (Android)</li>
+<li><strong>Writes</strong> the meals (calories, protein, carbs, fat), water, and weigh-ins you log in NutrAI back to Apple Health or Health Connect</li>
+</ul>
+<p>Steps, calories burned, and water logged in other apps are read on your device to show on your Home screen; we do not store them on our servers. Weigh-ins from other apps are imported into your NutrAI weight history so your trend chart is complete, and are stored with your account like weigh-ins you enter yourself.</p>
+<p>Health data is used only to provide these features to you. We <strong>never</strong> use it for advertising or marketing, never sell it, never share it with data brokers, and never store it in iCloud. You can stop health sync at any time in the App's Settings, and revoke access in <strong>iOS Settings → Health → Data Access & Devices → NutrAI</strong> or in Health Connect's app permissions.</p>
+<h3>1.6 Subscription & Purchase Information</h3>
+<ul>
+<li>Your subscription tier (Explorer, Member, Pro) and credit ("bánh bao") balance</li>
 <li>Purchase and subscription status, provided to us by <strong>RevenueCat</strong> and the <strong>Apple App Store</strong> or <strong>Google Play Store</strong></li>
 <li>We do <strong>not</strong> collect or store your payment card number, bank details, or other payment credentials — these are handled entirely by Apple or Google.</li>
 </ul>
-<h3>1.6 Device & Usage Information</h3>
+<h3>1.7 Device & Usage Information</h3>
 <ul>
 <li>Push notification token (via Firebase Cloud Messaging), so we can deliver reminders</li>
 <li>App configuration flags (via Firebase Remote Config)</li>
+<li><strong>App usage events</strong> (via Google Analytics for Firebase): which screens you open and which features you use — for example starting a scan, logging a meal, or claiming a reward — together with an app-instance identifier and your NutrAI account ID. Some events carry simple details, such as how many foods a scan found or how much water you logged, but never your meal photos, meal descriptions, chat messages, or data read from Apple Health or Health Connect.</li>
 <li>Device type, operating system, app version, and language/locale setting</li>
 <li>Basic diagnostic and crash information needed to keep the App running reliably</li>
 </ul>
-<h3>1.7 Information We Do Not Intentionally Collect</h3>
+<p>We use usage events only to understand how the App is used and to improve it. Analytics runs with all advertising features turned off: we do not collect your device's advertising identifier (IDFA / Android Advertising ID), do not personalise ads, and do not track you across other companies' apps or websites.</p>
+<h3>1.8 Information We Do Not Intentionally Collect</h3>
 <p>We do not collect precise location data, contacts, or browsing history from other apps.</p>
 <hr>
 <h2>2. How We Use Your Information</h2>
@@ -71,8 +84,10 @@
 <li>Power the conversational AI nutrition assistant, using your logged nutrition data as context</li>
 <li>Store your nutrition history and show trends, charts, and progress over time</li>
 <li>Recommend and track diet plans</li>
-<li>Process and manage your subscription and credit balance</li>
-<li>Send you push or local notifications you have opted into (e.g., meal reminders)</li>
+<li>Track water, weight, and streaks, and sync them with Apple Health or Health Connect if you turn that on</li>
+<li>Process and manage your subscription and credit balance, and grant rewards</li>
+<li>Send you push or local notifications you have opted into (e.g., meal, streak, and weekly-summary reminders)</li>
+<li>Understand which features are used, so we can fix problems and improve the App</li>
 <li>Localize the App into your preferred language</li>
 <li>Maintain, secure, debug, and improve the App</li>
 <li>Comply with legal obligations</li>
@@ -80,14 +95,17 @@
 <p>We do <strong>not</strong> sell your personal information.</p>
 <hr>
 <h2>3. AI Processing Disclosure</h2>
-<p>NutrAI uses <strong>Anthropic's Claude AI models</strong> to power two features:</p>
+<p>NutrAI uses <strong>Anthropic's Claude AI models</strong> to power these features, only when you use them:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Feature</th><th>What is sent to Anthropic</th><th>Purpose</th></tr></thead>
 <tbody>
-<tr><td>Meal Scanning</td><td>The meal photo you capture</td><td>Identify foods and estimate calories/macros</td></tr>
+<tr><td>Meal Scanning</td><td>The meal photo you capture or pick</td><td>Identify foods and estimate calories/macros</td></tr>
+<tr><td>Quick Log</td><td>The meal description you type</td><td>Turn your words into foods with calories/macros</td></tr>
 <tr><td>AI Chat Assistant</td><td>Your chat messages and a compact summary of your recent nutrition data</td><td>Provide conversational nutrition guidance</td></tr>
+<tr><td>Weekly Review</td><td>A compact summary of one week: daily calories and macros, your calorie goal, streak, and — when known — water intake and body weight</td><td>Write a short personal review of your week</td></tr>
 </tbody>
 </table></div>
+<p>Requests go through our own server, which adds no extra personal data. The chat summary includes the name on your profile so the assistant can address you; your email address and account ID are not sent to Anthropic. If you connected Apple Health or Health Connect, imported weigh-ins can be part of the weekly summary above, and are used only to write your review.</p>
 <p>Anthropic processes this data on our behalf under its own data processing terms and does not use it to train its models under our commercial agreement. AI-generated nutrition estimates are <strong>approximations</strong> and may not be perfectly accurate — see Section 10 of our <a href="./terms.html">Terms & Conditions</a>.</p>
 <hr>
 <h2>4. Third-Party Service Providers</h2>
@@ -95,9 +113,10 @@
 <div class="table-wrap"><table>
 <thead><tr><th>Provider</th><th>Data Shared</th><th>Purpose</th></tr></thead>
 <tbody>
-<tr><td><strong>Supabase</strong></td><td>Account, profile, meal logs, meal photos</td><td>Authentication, database, and file storage (our backend)</td></tr>
-<tr><td><strong>Anthropic</strong></td><td>Meal photos, chat messages, nutrition context</td><td>AI food recognition and chat assistant</td></tr>
-<tr><td><strong>Firebase (Google)</strong></td><td>Push token, device/app metadata</td><td>Push notifications and remote app configuration</td></tr>
+<tr><td><strong>Supabase</strong></td><td>Account, profile, meal logs, meal photos, water and weight logs</td><td>Authentication, database, and file storage (our backend)</td></tr>
+<tr><td><strong>Anthropic</strong></td><td>Meal photos, meal descriptions, chat messages, nutrition summaries</td><td>AI food recognition, chat assistant, and weekly review</td></tr>
+<tr><td><strong>Firebase (Google)</strong></td><td>Push token, app usage events, app-instance ID, account ID, device/app metadata</td><td>Push notifications, usage analytics, and remote app configuration</td></tr>
+<tr><td><strong>Apple Health / Health Connect</strong></td><td>Health data you allow (stays under your control on your device)</td><td>Optional health sync</td></tr>
 <tr><td><strong>RevenueCat</strong></td><td>Purchase/subscription status, anonymized user ID</td><td>Subscription management</td></tr>
 <tr><td><strong>Google Sign-In / Sign in with Apple</strong></td><td>Name, email (if you choose these sign-in methods)</td><td>Authentication</td></tr>
 <tr><td><strong>Apple App Store / Google Play</strong></td><td>Payment details, purchase history</td><td>Billing and payment processing</td></tr>
@@ -124,6 +143,7 @@
 <li><strong>Correct</strong> inaccurate profile data directly in the App (Profile screen)</li>
 <li><strong>Delete</strong> your account and associated data (Section 8)</li>
 <li><strong>Withdraw consent</strong> for push notifications at any time, in your device or App settings</li>
+<li><strong>Stop health sync</strong> at any time in App settings, and revoke Apple Health or Health Connect access in your device settings</li>
 <li><strong>Object to or restrict</strong> certain processing, or request data portability</li>
 </ul>
 <p>To exercise any of these rights, contact us at <strong>troylee.it@gmail.com</strong>.</p>
@@ -133,7 +153,11 @@
 <ul>
 <li>Your profile and authentication record</li>
 <li>Your meal logs, meal photos, and nutrition history</li>
+<li>Your water, weight, streak, and reward history</li>
 <li>Your diet plan history</li>
+</ul>
+<p>Data that NutrAI wrote to Apple Health or Health Connect stays there under your control; you can delete it in the Health or Health Connect app.</p>
+<ul>
 <li>Your subscription linkage (your subscription itself is managed by Apple/Google and must be cancelled separately through your App Store/Play Store account settings)</li>
 </ul>
 <p>You may also request deletion by emailing <strong>troylee.it@gmail.com</strong> from your registered email address.</p>
