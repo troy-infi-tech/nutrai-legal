@@ -53,10 +53,10 @@
 <h3>1.5 Apple Health & Health Connect (optional)</h3>
 <p>If you turn on health sync, and only for the data types you allow in the system permission screen, the App:</p>
 <ul>
-<li><strong>Reads</strong> steps, active calories burned, body weight, and water intake from Apple Health (iOS) or Health Connect (Android)</li>
+<li><strong>Reads</strong> steps, active and resting calories burned, workouts, sleep, height, body weight, and water intake from Apple Health (iOS) or Health Connect (Android); on iOS it also reads exercise minutes, BMI, and your Activity ring summaries (Move, Exercise, Stand)</li>
 <li><strong>Writes</strong> the meals (calories, protein, carbs, fat), water, and weigh-ins you log in NutrAI back to Apple Health or Health Connect</li>
 </ul>
-<p>Steps, calories burned, and water logged in other apps are read on your device to show on your Home screen; we do not store them on our servers. Weigh-ins from other apps are imported into your NutrAI weight history so your trend chart is complete, and are stored with your account like weigh-ins you enter yourself.</p>
+<p>Steps, calories burned, workouts, sleep, Activity rings, BMI, and water logged in other apps are read on your device to show on your Home, Profile, and Settings screens; we do not store them on our servers. Weigh-ins from other apps are imported into your NutrAI weight history so your trend chart is complete, and are stored with your account like weigh-ins you enter yourself. If your profile has no height, the App fills it in from Apple Health or Health Connect, and it is stored with your profile when you save it. When you use the AI chat or the weekly review, a short summary of your activity and sleep is sent to our AI provider only to write the answer — see Section 3.</p>
 <p>Health data is used only to provide these features to you. We <strong>never</strong> use it for advertising or marketing, never sell it, never share it with data brokers, and never store it in iCloud. You can stop health sync at any time in the App's Settings, and revoke access in <strong>iOS Settings → Health → Data Access & Devices → NutrAI</strong> or in Health Connect's app permissions.</p>
 <h3>1.6 Subscription & Purchase Information</h3>
 <ul>
@@ -101,11 +101,11 @@
 <tbody>
 <tr><td>Meal Scanning</td><td>The meal photo you capture or pick</td><td>Identify foods and estimate calories/macros</td></tr>
 <tr><td>Quick Log</td><td>The meal description you type</td><td>Turn your words into foods with calories/macros</td></tr>
-<tr><td>AI Chat Assistant</td><td>Your chat messages and a compact summary of your recent nutrition data</td><td>Provide conversational nutrition guidance</td></tr>
-<tr><td>Weekly Review</td><td>A compact summary of one week: daily calories and macros, your calorie goal, streak, and — when known — water intake and body weight</td><td>Write a short personal review of your week</td></tr>
+<tr><td>AI Chat Assistant</td><td>Your chat messages and a compact summary of your recent nutrition data; if you connected Apple Health or Health Connect, also today's steps, active calories, workouts (type, minutes, calories), and last night's sleep</td><td>Provide conversational nutrition guidance</td></tr>
+<tr><td>Weekly Review</td><td>A compact summary of one week: daily calories and macros, your calorie goal, streak, and — when known — water intake and body weight; if you connected Apple Health or Health Connect, also daily steps, active calories, workout minutes, hours of sleep, and your average daily calorie burn</td><td>Write a short personal review of your week</td></tr>
 </tbody>
 </table></div>
-<p>Requests go through our own server, which adds no extra personal data. The chat summary includes the name on your profile so the assistant can address you; your email address and account ID are not sent to Anthropic. If you connected Apple Health or Health Connect, imported weigh-ins can be part of the weekly summary above, and are used only to write your review.</p>
+<p>Requests go through our own server, which adds no extra personal data. The chat summary includes the name on your profile so the assistant can address you; your email address and account ID are not sent to Anthropic. If you connected Apple Health or Health Connect, the health data listed above (activity, workouts, sleep, and imported weigh-ins) is sent only to answer you or write your review, and is never used for advertising or marketing.</p>
 <p>Anthropic processes this data on our behalf under its own data processing terms and does not use it to train its models under our commercial agreement. AI-generated nutrition estimates are <strong>approximations</strong> and may not be perfectly accurate — see Section 10 of our <a href="./terms.html">Terms & Conditions</a>.</p>
 <hr>
 <h2>4. Third-Party Service Providers</h2>
@@ -114,7 +114,7 @@
 <thead><tr><th>Provider</th><th>Data Shared</th><th>Purpose</th></tr></thead>
 <tbody>
 <tr><td><strong>Supabase</strong></td><td>Account, profile, meal logs, meal photos, water and weight logs</td><td>Authentication, database, and file storage (our backend)</td></tr>
-<tr><td><strong>Anthropic</strong></td><td>Meal photos, meal descriptions, chat messages, nutrition summaries</td><td>AI food recognition, chat assistant, and weekly review</td></tr>
+<tr><td><strong>Anthropic</strong></td><td>Meal photos, meal descriptions, chat messages, nutrition summaries, and — if you turned on health sync — activity and sleep summaries</td><td>AI food recognition, chat assistant, and weekly review</td></tr>
 <tr><td><strong>Firebase (Google)</strong></td><td>Push token, app usage events, app-instance ID, account ID, device/app metadata</td><td>Push notifications, usage analytics, and remote app configuration</td></tr>
 <tr><td><strong>Apple Health / Health Connect</strong></td><td>Health data you allow (stays under your control on your device)</td><td>Optional health sync</td></tr>
 <tr><td><strong>RevenueCat</strong></td><td>Purchase/subscription status, anonymized user ID</td><td>Subscription management</td></tr>
